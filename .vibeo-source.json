@@ -1,7 +1,7 @@
 {
   "source": "https://github.com/SonYoungguk/sciencelab",
-  "sourceCommit": "11e813351e8b50a5302689ffc9e8b1071b47c241",
+  "sourceCommit": "397f55e4a77e957a4daab6ca5a53d4b576bcd3cf",
   "sourceBranch": "main",
-  "synchronizedAt": "2026-07-23T11:17:53.599Z",
+  "synchronizedAt": "2026-07-24T00:56:57.243Z",
   "note": "원본의 .github/workflows는 보안상 복제하지 않습니다."
 }
